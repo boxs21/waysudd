@@ -1,6 +1,6 @@
 import { useState, useMemo, useRef, useCallback } from 'react'
 import Map, { Marker, Source, Layer, type MapRef } from 'react-map-gl/mapbox'
-import type { LineLayer } from 'mapbox-gl'
+import type { LineLayerSpecification } from 'mapbox-gl'
 import 'mapbox-gl/dist/mapbox-gl.css'
 import './App.css'
 import rooms from './data/rooms.json'
@@ -58,7 +58,7 @@ export default function App() {
     }
   }, [selectedRoom, showDirections])
 
-  const routeLayerStyle: LineLayer = {
+  const routeLayerStyle: Omit<LineLayerSpecification, 'source'> & { id: string } = {
     id: 'route-line',
     type: 'line',
     paint: {

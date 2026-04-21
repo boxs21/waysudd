@@ -1,0 +1,23 @@
+[
+  { "id": "s227", "nombre": "Sala S227", "edificio": "Edificio S", "piso": 2, "capacidad": 35, "tipo": "Sala de clases", "lat": -33.39144, "lng": -70.49980 },
+  { "id": "s228", "nombre": "Sala S228", "edificio": "Edificio S", "piso": 2, "capacidad": 35, "tipo": "Sala de clases", "lat": -33.39150, "lng": -70.49984 },
+  { "id": "s229", "nombre": "Sala S229", "edificio": "Edificio S", "piso": 2, "capacidad": 35, "tipo": "Sala de clases", "lat": -33.39156, "lng": -70.49988 },
+  { "id": "s230", "nombre": "Sala S230", "edificio": "Edificio S", "piso": 2, "capacidad": 40, "tipo": "Sala de clases", "lat": -33.39162, "lng": -70.49992 },
+  { "id": "s231", "nombre": "Sala S231", "edificio": "Edificio S", "piso": 2, "capacidad": 40, "tipo": "Sala de clases", "lat": -33.39168, "lng": -70.49996 },
+  { "id": "s232", "nombre": "Sala S232", "edificio": "Edificio S", "piso": 2, "capacidad": 40, "tipo": "Sala de clases", "lat": -33.39174, "lng": -70.50000 },
+  { "id": "s233", "nombre": "Sala S233", "edificio": "Edificio S", "piso": 2, "capacidad": 35, "tipo": "Sala de clases", "lat": -33.39180, "lng": -70.50004 },
+  { "id": "s234", "nombre": "Sala S234", "edificio": "Edificio S", "piso": 2, "capacidad": 35, "tipo": "Sala de clases", "lat": -33.39186, "lng": -70.50008 },
+  { "id": "s235", "nombre": "Sala S235", "edificio": "Edificio S", "piso": 2, "capacidad": 35, "tipo": "Sala de clases", "lat": -33.39192, "lng": -70.50012 },
+  { "id": "s327", "nombre": "Sala S327", "edificio": "Edificio S", "piso": 3, "capacidad": 35, "tipo": "Sala de clases", "lat": -33.39144, "lng": -70.49980 },
+  { "id": "s328", "nombre": "Sala S328", "edificio": "Edificio S", "piso": 3, "capacidad": 35, "tipo": "Sala de clases", "lat": -33.39150, "lng": -70.49984 },
+  { "id": "s329", "nombre": "Sala S329", "edificio": "Edificio S", "piso": 3, "capacidad": 35, "tipo": "Sala de clases", "lat": -33.39156, "lng": -70.49988 },
+  { "id": "s330", "nombre": "Sala S330", "edificio": "Edificio S", "piso": 3, "capacidad": 40, "tipo": "Sala de clases", "lat": -33.39162, "lng": -70.49992 },
+  { "id": "s331", "nombre": "Sala S331", "edificio": "Edificio S", "piso": 3, "capacidad": 40, "tipo": "Sala de clases", "lat": -33.39168, "lng": -70.49996 },
+  { "id": "s332", "nombre": "Sala S332", "edificio": "Edificio S", "piso": 3, "capacidad": 40, "tipo": "Sala de clases", "lat": -33.39174, "lng": -70.50000 },
+  { "id": "s333", "nombre": "Sala S333", "edificio": "Edificio S", "piso": 3, "capacidad": 35, "tipo": "Sala de clases", "lat": -33.39180, "lng": -70.50004 },
+  { "id": "s334", "nombre": "Sala S334", "edificio": "Edificio S", "piso": 3, "capacidad": 35, "tipo": "Sala de clases", "lat": -33.39186, "lng": -70.50008 },
+  { "id": "s335", "nombre": "Sala S335", "edificio": "Edificio S", "piso": 3, "capacidad": 35, "tipo": "Sala de clases", "lat": -33.39192, "lng": -70.50012 },
+  { "id": "biblioteca", "nombre": "Biblioteca", "edificio": "Edificio G", "piso": 1, "capacidad": 150, "tipo": "Biblioteca", "lat": -33.39192, "lng": -70.50163 },
+  { "id": "casino", "nombre": "Casino", "edificio": "Edificio H", "piso": 1, "capacidad": 200, "tipo": "Casino", "lat": -33.39222, "lng": -70.50123 },
+  { "id": "gimnasio", "nombre": "Gimnasio", "edificio": "Edificio S", "piso": 1, "capacidad": 80, "tipo": "Gimnasio", "lat": -33.39223, "lng": -70.49984 }
+]

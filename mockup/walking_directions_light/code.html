@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Walking Directions - Sala A301</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#0070eb",
+                    "outline-variant": "#c1c6d7",
+                    "surface-container-highest": "#e3e2e7",
+                    "on-tertiary-container": "#fffbff",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed-variant": "#004493",
+                    "on-primary-container": "#fefcff",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#7c2e00",
+                    "tertiary-fixed-dim": "#ffb595",
+                    "on-background": "#1a1b1f",
+                    "surface-variant": "#e3e2e7",
+                    "surface-bright": "#faf9fe",
+                    "background": "#faf9fe",
+                    "on-secondary-container": "#00732a",
+                    "surface": "#faf9fe",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed": "#ffdbcc",
+                    "secondary": "#006e28",
+                    "primary-fixed": "#d8e2ff",
+                    "surface-container": "#eeedf3",
+                    "on-primary-fixed": "#001a41",
+                    "outline": "#717786",
+                    "surface-container-high": "#e9e7ed",
+                    "secondary-fixed": "#72fe88",
+                    "primary": "#0058bc",
+                    "tertiary": "#9e3d00",
+                    "secondary-container": "#6ffb85",
+                    "secondary-fixed-dim": "#53e16f",
+                    "surface-tint": "#005bc1",
+                    "on-secondary-fixed-variant": "#00531c",
+                    "surface-container-low": "#f4f3f8",
+                    "on-secondary-fixed": "#002107",
+                    "on-surface-variant": "#414755",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#dad9df",
+                    "on-surface": "#1a1b1f",
+                    "inverse-on-surface": "#f1f0f5",
+                    "primary-fixed-dim": "#adc6ff",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#351000",
+                    "tertiary-container": "#c64f00",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#2f3034",
+                    "inverse-primary": "#adc6ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .dotted-path {
+            stroke-dasharray: 4 8;
+        }
+        /* Custom scrollbar suppression */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-background antialiased overflow-hidden">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_40px_40px_-15px_rgba(26,27,31,0.04)] flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="p-2 -ml-2 hover:bg-slate-100/50 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<div class="flex flex-col">
+<h1 class="font-headline font-bold text-lg tracking-tight text-slate-900 leading-tight">Sala A301</h1>
+<span class="text-[13px] font-semibold text-primary">3 min · 180 m</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="w-10 h-10 rounded-full flex items-center justify-center bg-surface-container hover:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant">info</span>
+</button>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="relative h-screen pt-20 pb-24 overflow-hidden">
+<!-- Map Canvas (Top Half) -->
+<div class="absolute inset-0 z-0 h-[60%]">
+<img alt="Detailed architectural campus map blueprint with clear building outlines and walking paths" class="w-full h-full object-cover grayscale opacity-40" data-alt="Modern minimalist architectural map of a university campus showing clean white buildings on a light grey grid background" data-location="University Campus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOaKktUHc8-qU55DSN_CSUhjBhvYOkzEKPXgqsVcf-a3zkRA3-tO3hKGCR-hv87jBRzlRlw8n9BM2dJ6OqhdMkOxVg3dgxbJJUpjVdkshuTwe2cC9kbcNiwWcEcBt6sgLHFY6i0lgRttnmF2D9QOIGzG_UjiAkTvl4ZH3cu9WS3VQBzPgSzd5g0SGT6C6b7OFXryPMRmY8apZiRMNPraxafE1o_bikQ2KFadsoU4DWTSIS4oGEQaQcaljkWmR5rMh_TTK4n6-uyo4y"/>
+<!-- Floating Map Elements Over Map -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<!-- SVG Route Simulation -->
+<svg class="w-full h-full absolute top-0 left-0" fill="none" viewbox="0 0 400 600" xmlns="http://www.w3.org/2000/svg">
+<path class="dotted-path" d="M200 450 L200 350 L300 350 L300 250 L250 250" stroke="#0058bc" stroke-linecap="round" stroke-width="5"></path>
+<!-- Start Pin -->
+<circle cx="200" cy="450" fill="#006e28" r="6"></circle>
+<!-- End Pin -->
+<circle cx="250" cy="250" fill="#0058bc" r="10"></circle>
+<circle cx="250" cy="250" fill="white" r="4"></circle>
+</svg>
+</div>
+</div>
+<!-- Floating Bottom Panel (Instruction List) -->
+<section class="absolute bottom-0 left-0 right-0 z-10 h-[55%] bg-white/90 backdrop-blur-2xl rounded-t-[32px] shadow-[0_-10px_40px_rgba(0,0,0,0.06)] border-t border-outline-variant/15 flex flex-col">
+<!-- Drag Handle -->
+<div class="w-full flex justify-center py-3">
+<div class="w-10 h-1 rounded-full bg-outline-variant/50"></div>
+</div>
+<!-- Content Area -->
+<div class="flex-1 overflow-y-auto no-scrollbar px-6 pb-32">
+<!-- Start Chip -->
+<div class="mb-6">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-secondary-container/30 text-on-secondary-container text-[11px] font-bold tracking-widest uppercase">
+                        Inicio
+                    </span>
+</div>
+<!-- Steps -->
+<div class="space-y-0">
+<!-- Step 1 -->
+<div class="flex items-start gap-5 py-5 border-b border-outline-variant/10">
+<div class="w-10 h-10 flex items-center justify-center bg-surface-container rounded-xl">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="directions_walk">directions_walk</span>
+</div>
+<div class="flex-1">
+<p class="text-[15px] font-semibold text-on-surface leading-snug">Sal por la entrada principal del Edificio B</p>
+<p class="text-[13px] text-outline mt-1 font-medium">40 m</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex items-start gap-5 py-5 border-b border-outline-variant/10">
+<div class="w-10 h-10 flex items-center justify-center bg-surface-container rounded-xl">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="turn_right">turn_right</span>
+</div>
+<div class="flex-1">
+<p class="text-[15px] font-semibold text-on-surface leading-snug">Gira a la derecha hacia el Edificio A</p>
+<p class="text-[13px] text-outline mt-1 font-medium">60 m</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex items-start gap-5 py-5 border-b border-outline-variant/10">
+<div class="w-10 h-10 flex items-center justify-center bg-surface-container rounded-xl">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="stairs">stairs</span>
+</div>
+<div class="flex-1">
+<p class="text-[15px] font-semibold text-on-surface leading-snug">Sube por las escaleras al Piso 3</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="px-2 py-0.5 bg-surface-container-high rounded text-[11px] font-bold text-on-surface-variant">Piso 1</span>
+<span class="material-symbols-outlined text-[14px] text-outline">trending_flat</span>
+<span class="px-2 py-0.5 bg-primary-container/10 rounded text-[11px] font-bold text-primary">Piso 3</span>
+</div>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="flex items-start gap-5 py-5 border-b border-outline-variant/10">
+<div class="w-10 h-10 flex items-center justify-center bg-surface-container rounded-xl">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="east">east</span>
+</div>
+<div class="flex-1">
+<p class="text-[15px] font-semibold text-on-surface leading-snug">Toma el pasillo central hacia la derecha</p>
+<p class="text-[13px] text-outline mt-1 font-medium">50 m</p>
+</div>
+</div>
+<!-- Step 5 -->
+<div class="flex items-start gap-5 py-5">
+<div class="w-10 h-10 flex items-center justify-center bg-primary-container rounded-xl">
+<span class="material-symbols-outlined text-on-primary-container" data-icon="location_on" data-weight="fill" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div class="flex-1">
+<p class="text-[15px] font-semibold text-on-surface leading-snug">Sala A301 a tu izquierda</p>
+<p class="text-[13px] text-primary mt-1 font-bold">Llegada</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky CTA Button -->
+<div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-white via-white to-transparent">
+<button class="w-full h-14 rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-bold tracking-tight text-lg shadow-lg shadow-primary/20 active:scale-[0.98] transition-transform flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">navigation</span>
+                    Iniciar navegación
+                </button>
+</div>
+</section>
+</main>
+<!-- Suppressed BottomNavBar (Hidden on this focus-task screen per UX Goal) -->
+<!-- But if required by strict shell logic rules for a top-level destination, it would go here. 
+         Given this is a "Task-Focused" directions screen, suppression is prioritized. -->
+</body></html>

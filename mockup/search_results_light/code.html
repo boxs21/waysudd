@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Campus Map - Search Results</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-container": "#0070eb",
+            "outline-variant": "#c1c6d7",
+            "surface-container-highest": "#e3e2e7",
+            "on-tertiary-container": "#fffbff",
+            "on-error": "#ffffff",
+            "on-primary-fixed-variant": "#004493",
+            "on-primary-container": "#fefcff",
+            "error": "#ba1a1a",
+            "on-tertiary-fixed-variant": "#7c2e00",
+            "tertiary-fixed-dim": "#ffb595",
+            "on-background": "#1a1b1f",
+            "surface-variant": "#e3e2e7",
+            "surface-bright": "#faf9fe",
+            "background": "#faf9fe",
+            "on-secondary-container": "#00732a",
+            "surface": "#faf9fe",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#ffdbcc",
+            "secondary": "#006e28",
+            "primary-fixed": "#d8e2ff",
+            "surface-container": "#eeedf3",
+            "on-primary-fixed": "#001a41",
+            "outline": "#717786",
+            "surface-container-high": "#e9e7ed",
+            "secondary-fixed": "#72fe88",
+            "primary": "#0058bc",
+            "tertiary": "#9e3d00",
+            "secondary-container": "#6ffb85",
+            "secondary-fixed-dim": "#53e16f",
+            "surface-tint": "#005bc1",
+            "on-secondary-fixed-variant": "#00531c",
+            "surface-container-low": "#f4f3f8",
+            "on-secondary-fixed": "#002107",
+            "on-surface-variant": "#414755",
+            "error-container": "#ffdad6",
+            "surface-dim": "#dad9df",
+            "on-surface": "#1a1b1f",
+            "inverse-on-surface": "#f1f0f5",
+            "primary-fixed-dim": "#adc6ff",
+            "on-secondary": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed": "#351000",
+            "tertiary-container": "#c64f00",
+            "surface-container-lowest": "#ffffff",
+            "inverse-surface": "#2f3034",
+            "inverse-primary": "#adc6ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "headline": ["Inter"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .hide-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col overflow-hidden">
+<!-- TopAppBar Anchor (Mobile Hidden Top, Web Visible) -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_40px_40px_-15px_rgba(26,27,31,0.04)] flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<div class="p-2 hover:bg-slate-100/50 dark:hover:bg-slate-800/50 transition-colors rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400" data-icon="menu">menu</span>
+</div>
+<h1 class="text-lg font-bold text-slate-900 dark:text-white font-['Inter'] font-semibold tracking-tight">Campus Map</h1>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden border border-outline-variant/15">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="professional portrait of a young man with a friendly expression in a brightly lit studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyRaBlaVSf6X5yiEd8a8lviflZIIkK6IZHIeLaY77hbNdvQHMyBe_xDdIGe2l4AymXov5yZqyTsAI3rD_0IICici8FeSlHtjljMyHVzIDRdVe-6iLZKsFpDzxwFU8v-Q_hGxNhomvVtrqV_7DV7SsOnyIKvojwqPHcoHCOZZXTeLT8PnMlWRQRw8tVrxhrgP98twDf7z_WJCstW-6tI5n1yyNydjHq2beN2Rt5uIMKGVK-aWxnvDz0S-L14jpNDe5okNWCR7C7zAcp"/>
+</div>
+</header>
+<main class="flex-1 relative mt-16 pb-20 md:pb-0">
+<!-- Map Canvas -->
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-60" data-alt="clean minimal aerial map view of a city campus with soft pastel colors and simplified road networks" data-location="San Francisco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwOanav5lbjOuelWBdnlKlUbdappQz0HUA9x5xy-MeFPlVsNJApVEBZ836v_0PX70vx1Og8kPb9k0mjOXtIHiNSMwmIISvsZsCrU0RiQrPcMCW8xYx48C1HB7e257n7QGVyEm3HJPMaUE6fNP3H4WR1N-dx3n9osAcxEpCzGtr4EriHC_ZddS8vBoeUaKVEWCog3bZNnHa4TLvLUzUQluO7w8l7e7Z-fQpKGwqO9Az4aWM9VFL6RNHe_d-QRysRmuKxZNcmOHnPHaC"/>
+<!-- Subtle Floating UI Elements on Map -->
+<div class="absolute top-8 right-6 flex flex-col gap-3">
+<button class="w-12 h-12 glass-panel rounded-xl shadow-lg flex items-center justify-center text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="my_location">my_location</span>
+</button>
+<button class="w-12 h-12 glass-panel rounded-xl shadow-lg flex items-center justify-center text-on-surface-variant active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="layers">layers</span>
+</button>
+</div>
+</div>
+<!-- Search Bottom Sheet -->
+<div class="absolute inset-x-0 bottom-0 z-10 bg-surface-container-lowest rounded-t-[32px] shadow-[0_-10px_60px_rgba(0,0,0,0.08)] max-h-[751px] flex flex-col transform translate-y-0 transition-transform duration-300">
+<!-- Handle -->
+<div class="w-12 h-1.5 bg-surface-container-highest rounded-full mx-auto mt-4 mb-2"></div>
+<!-- Search Interface -->
+<div class="px-6 pt-2 pb-4">
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-primary" data-icon="search">search</span>
+</div>
+<input class="w-full bg-surface-container border-none rounded-xl py-4 pl-12 pr-12 text-on-surface font-medium focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all" placeholder="Buscar aulas, edificios..." type="text" value="A3"/>
+<div class="absolute inset-y-0 right-4 flex items-center">
+<span class="material-symbols-outlined text-outline cursor-pointer" data-icon="cancel">cancel</span>
+</div>
+</div>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 overflow-y-auto px-6 pb-24 hide-scrollbar">
+<div class="mb-6">
+<h2 class="text-[11px] font-bold tracking-[0.05em] uppercase text-outline mb-4 font-label">Sugerencias</h2>
+<div class="space-y-1">
+<!-- Search Result Item 1 -->
+<div class="flex items-center gap-4 p-3 -mx-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="location_on" data-weight="fill" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div class="flex-1 border-b border-outline-variant/10 pb-1 group-last:border-none">
+<p class="font-bold text-on-surface">Sala A301</p>
+<p class="text-sm text-outline">Edificio A · Piso 3 · 45 personas</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Search Result Item 2 -->
+<div class="flex items-center gap-4 p-3 -mx-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="location_on" data-weight="fill" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div class="flex-1 border-b border-outline-variant/10 pb-1 group-last:border-none">
+<p class="font-bold text-on-surface">Sala A302</p>
+<p class="text-sm text-outline">Edificio A · Piso 3 · 30 personas</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Search Result Item 3 -->
+<div class="flex items-center gap-4 p-3 -mx-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="location_on" data-weight="fill" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div class="flex-1 border-b border-outline-variant/10 pb-1 group-last:border-none">
+<p class="font-bold text-on-surface">Sala A303</p>
+<p class="text-sm text-outline">Edificio A · Piso 3 · 20 personas</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Search Result Item 4 -->
+<div class="flex items-center gap-4 p-3 -mx-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="location_on" data-weight="fill" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div class="flex-1 border-b border-outline-variant/10 pb-1 group-last:border-none">
+<p class="font-bold text-on-surface">Sala A304</p>
+<p class="text-sm text-outline">Edificio A · Piso 3 · 15 personas</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Special Result Item -->
+<div class="flex items-center gap-4 p-3 -mx-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="w-12 h-12 bg-secondary/10 rounded-xl flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" data-icon="meeting_room" data-weight="fill" style="font-variation-settings: 'FILL' 1;">meeting_room</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-on-surface">Auditorio 3</p>
+<p class="text-sm text-outline">Edificio B · Piso 1 · 150 personas</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar Anchor -->
+<nav class="fixed bottom-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl rounded-t-[24px] shadow-[0_-10px_40px_rgba(0,0,0,0.04)] border border-slate-400/15 flex justify-around items-center pt-3 pb-8 px-4 w-full">
+<!-- Explore -->
+<a class="flex flex-col items-center justify-center text-blue-600 dark:text-blue-400 scale-110 transition-transform hover:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="text-[11px] font-medium tracking-wide uppercase font-['Inter'] mt-1">Explore</span>
+</a>
+<!-- Saved -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+<span class="text-[11px] font-medium tracking-wide uppercase font-['Inter'] mt-1">Saved</span>
+</a>
+<!-- Transit -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="directions_bus">directions_bus</span>
+<span class="text-[11px] font-medium tracking-wide uppercase font-['Inter'] mt-1">Transit</span>
+</a>
+<!-- Report -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="flag">flag</span>
+<span class="text-[11px] font-medium tracking-wide uppercase font-['Inter'] mt-1">Report</span>
+</a>
+</nav>
+</body></html>

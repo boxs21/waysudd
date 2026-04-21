@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(cp -n /tmp/waysudd-scaffold/package.json /Users/boxs/dev/waysudd/package.json)",
+      "Bash(cp -n /tmp/waysudd-scaffold/tsconfig.json /Users/boxs/dev/waysudd/tsconfig.json)",
+      "Bash(cp -n /tmp/waysudd-scaffold/tsconfig.app.json /Users/boxs/dev/waysudd/tsconfig.app.json)",
+      "Bash(cp -n /tmp/waysudd-scaffold/tsconfig.node.json /Users/boxs/dev/waysudd/tsconfig.node.json)",
+      "Bash(cp -n /tmp/waysudd-scaffold/vite.config.ts /Users/boxs/dev/waysudd/vite.config.ts)",
+      "Bash(npm install *)",
+      "Bash(node *)",
+      "Bash(npx tailwindcss *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(gh auth *)",
+      "Bash(brew install *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}
